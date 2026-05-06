@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>What's Your Flavor</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="f.css">
+<script src="ff.js"></script>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="header">
+    <div class="header-eyebrow">A flavor quiz</div>
+    <h1 id="mainTitle">What's<br>your <em>flavor?</em></h1>
+    <p class="header-sub" id="mainSub">Five questions. One scoop. Total truth.</p>
+  </header>
+
+  <!-- Cone -->
+  <div class="cone-area" id="coneArea">
+    <div class="cone-svg-wrap">
+      <svg id="coneViz" width="140" height="160" viewBox="0 0 140 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- cone body -->
+        <polygon points="20,72 120,72 70,155" fill="#C49A3C" opacity="0.9"/>
+        <line x1="20" y1="72" x2="70" y2="155" stroke="#8B6C2A" stroke-width="1" opacity="0.4"/>
+        <line x1="45" y1="72" x2="70" y2="155" stroke="#8B6C2A" stroke-width="0.8" opacity="0.3"/>
+        <line x1="70" y1="72" x2="70" y2="155" stroke="#8B6C2A" stroke-width="0.8" opacity="0.3"/>
+        <line x1="95" y1="72" x2="70" y2="155" stroke="#8B6C2A" stroke-width="0.8" opacity="0.3"/>
+        <line x1="120" y1="72" x2="70" y2="155" stroke="#8B6C2A" stroke-width="1" opacity="0.4"/>
+        <line x1="25" y1="90" x2="115" y2="90" stroke="#8B6C2A" stroke-width="0.6" opacity="0.25"/>
+        <line x1="33" y1="108" x2="107" y2="108" stroke="#8B6C2A" stroke-width="0.6" opacity="0.25"/>
+        <line x1="44" y1="126" x2="96" y2="126" stroke="#8B6C2A" stroke-width="0.6" opacity="0.25"/>
+        <!-- scoop 2 (bottom) -->
+        <ellipse id="s2" cx="70" cy="68" rx="50" ry="28" fill="#F4A0C0"/>
+        <!-- scoop 1 (top) -->
+        <ellipse id="s1" cx="70" cy="40" rx="38" ry="38" fill="#F4A0C0"/>
+        <!-- highlight -->
+        <ellipse id="s1hi" cx="58" cy="26" rx="12" ry="8" fill="white" opacity="0.18"/>
+        <!-- cherry stem -->
+        <path d="M70 4 Q78 -4 82 2" stroke="#4A6E30" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+        <!-- cherry -->
+        <circle id="cherry" cx="70" cy="5" r="7" fill="#C03040"/>
+        <circle cx="68" cy="3" r="2" fill="white" opacity="0.3"/>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Progress dots -->
+  <div class="dots" id="dots" style="display:none">
+    <div class="dot active" data-i="0"></div>
+    <div class="dot" data-i="1"></div>
+    <div class="dot" data-i="2"></div>
+    <div class="dot" data-i="3"></div>
+    <div class="dot" data-i="4"></div>
+  </div>
+
+  <!-- Main content area -->
+  <div id="screen">
+
+    <!-- START -->
+    <div id="startScreen" class="start-area">
+      <div class="start-cta">
+        <button class="btn-start" onclick="startQuiz()">Begin</button>
+        <span class="start-note">takes about 90 seconds</span>
+      </div>
+    </div>
+
+    <!-- QUIZ (hidden) -->
+    <div id="quizScreen" style="display:none"></div>
+
+    <!-- RESULT (hidden) -->
+    <div id="resultScreen" style="display:none"></div>
+
+  </div>
+
+</div>
+
+
+</body>
+</html>
